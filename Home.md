@@ -1,7 +1,7 @@
 **🐶 Skript Pets 🐶 [1.16 - 1.19]**
 
 This skript allows you to equip custom pets, with unique skills and and pet upgrades. It includes a pet shop (normal menu and roulette randomization), custom skills and changeable sound/message system.
-Place the skript inside your /scripts folder, /sk reload pets and the folder /plugins/Pets with messages.yml, config.yml, pets.yml and rewards.yml should be generated automatically! Regen the default files by removing the old ones.
+Place the skript inside your /scripts folder, /sk reload pets and the folder /plugins/Pets with messages.yml, config.yml and pets.yml should be generated automatically! Regen the default files by removing the old ones.
 
 Please message **Pieter#8471** on discord for support or join my discord https://discord.gg/FM6RehvA3E.
 
